@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="รายงานสรุปการวิเคราะห์เปรียบเทียบนโยบายและวิสัยทัศน์ผู้สมัครรับเลือกสรรเป็นคณบดีคณะแพทยศาสตร์ศิริราชพยาบาล มหาวิทยาลัยมหิดล วาระปี 2569">
+  <title>วิเคราะห์เปรียบเทียบนโยบายผู้สมัครคณบดีศิริราช 2569</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      /* Theme colors (Light Mode by default) */
+      --bg-primary: #f8fafc;
+      --bg-secondary: #ffffff;
+      --bg-tertiary: #f1f5f9;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-tertiary: #94a3b8;
+      
+      --color-primary: #059669; /* Emerald/Medical Green */
+      --color-primary-light: #ecfdf5;
+      --color-primary-hover: #047857;
+      
+      --color-secondary: #1e3a8a; /* Royal Blue */
+      --color-secondary-light: #eff6ff;
+      
+      --color-accent: #d97706; /* Golden Amber */
+      --color-accent-light: #fef3c7;
+      
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+      
+      --font-th: 'Sarabun', system-ui, -apple-system, sans-serif;
+      --font-en: 'Outfit', system-ui, -apple-system, sans-serif;
+      
+      --sidebar-width: 280px;
+    }
+
+    [data-theme="dark"] {
+      --bg-primary: #0b1329;
+      --bg-secondary: #131c35;
+      --bg-tertiary: #1c2642;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-tertiary: #64748b;
+      
+      --color-primary: #10b981;
+      --color-primary-light: #064e3b;
+      --color-primary-hover: #059669;
+      
+      --color-secondary: #3b82f6;
+      --color-secondary-light: #172554;
+      
+      --color-accent: #f59e0b;
+      --color-accent-light: #78350f;
+      
+      --border-color: #2a3554;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.5);
+      --shadow-md: 0 4px 6px rgba(0,0,0,0.4);
+      --shadow-lg: 0 10px 15px rgba(0,0,0,0.3);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-th);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Layout */
+    .sidebar {
+      width: var(--sidebar-width);
+      background-color: var(--bg-secondary);
+      border-right: 1px solid var(--border-color);
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      z-index: 100;
+      transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .main-content {
+      margin-left: var(--sidebar-width);
+      flex: 1;
+      padding: 40px;
+      max-width: 1200px;
+      transition: margin-left 0.3s ease;
+    }
+
+    /* Sidebar Components */
+    .sidebar-header {
+      padding: 24px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sidebar-logo {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-en);
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+
+    .sidebar-title-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .sidebar-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+      font-family: var(--font-en);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .sidebar-menu {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .menu-section-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      font-family: var(--font-en);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text-tertiary);
+      padding: 12px 12px 6px;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .menu-item svg {
+      width: 18px;
+      height: 18px;
+      color: var(--text-tertiary);
+      transition: color 0.2s ease;
+    }
+
+    .menu-item:hover, .menu-item.active {
+      color: var(--color-primary);
+      background-color: var(--color-primary-light);
+    }
+
+    .menu-item:hover svg, .menu-item.active svg {
+      color: var(--color-primary);
+    }
+
+    .menu-item.sub-item {
+      padding-left: 32px;
+      font-size: 0.85rem;
+    }
+
+    .sidebar-footer {
+      padding: 20px 16px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .theme-toggle-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background-color: transparent;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-weight: 500;
+    }
+
+    .theme-toggle-btn:hover {
+      background-color: var(--bg-tertiary);
+      color: var(--text-primary);
+    }
+
+    /* Main Content Components */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .search-wrapper {
+      position: relative;
+      width: 320px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 16px 10px 40px;
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+      font-size: 0.85rem;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+    }
+
+    .search-wrapper svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-tertiary);
+      pointer-events: none;
+    }
+
+    /* Content Sections */
+    .section-card {
+      background-color: var(--bg-secondary);
+      border-radius: 16px;
+      border: 1px solid var(--border-color);
+      padding: 32px;
+      margin-bottom: 40px;
+      box-shadow: var(--shadow-sm);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 24px;
+      background-color: var(--color-primary);
+      border-radius: 4px;
+    }
+
+    /* Dashboard Metrics */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .metric-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease;
+    }
+
+    .metric-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .metric-icon {
+      background-color: var(--color-primary-light);
+      color: var(--color-primary);
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .metric-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .metric-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .metric-val {
+      font-family: var(--font-en);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.1;
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* Hero Unit */
+    .hero-unit {
+      background: linear-gradient(135deg, var(--color-secondary-light) 0%, var(--bg-secondary) 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 40px;
+      margin-bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    [data-theme="dark"] .hero-unit {
+      background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .hero-tag {
+      align-self: flex-start;
+      background-color: var(--color-accent-light);
+      color: var(--color-accent);
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.3;
+      max-width: 800px;
+    }
+
+    .hero-desc {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      max-width: 800px;
+    }
+
+    /* Policy Matcher Tool */
+    .matcher-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .priority-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .priority-option {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .priority-option:hover {
+      border-color: var(--color-primary);
+      background-color: var(--bg-tertiary);
+    }
+
+    .checkbox-custom {
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--text-tertiary);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .priority-option.selected {
+      border-color: var(--color-primary);
+      background-color: var(--color-primary-light);
+    }
+
+    .priority-option.selected .checkbox-custom {
+      border-color: var(--color-primary);
+      background-color: var(--color-primary);
+    }
+
+    .priority-option.selected .checkbox-custom::after {
+      content: '✓';
+      color: white;
+      font-size: 0.75rem;
+      font-weight: bold;
+    }
+
+    .priority-label-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .priority-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .priority-category {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+      margin-top: 4px;
+      font-family: var(--font-en);
+      font-weight: 500;
+    }
+
+    .matcher-action-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .matcher-btn {
+      background-color: var(--color-primary);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .matcher-btn:hover {
+      background-color: var(--color-primary-hover);
+    }
+
+    .matcher-results {
+      margin-top: 24px;
+      display: none;
+      animation: fadeIn 0.4s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .results-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--text-primary);
+    }
+
+    .result-cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .result-row {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .result-cand-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 180px;
+    }
+
+    .result-cand-num {
+      background-color: var(--color-primary);
+      color: white;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .result-cand-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .result-progress-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .result-progress-track {
+      flex: 1;
+      height: 8px;
+      background-color: var(--bg-tertiary);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .result-progress-fill {
+      height: 100%;
+      background-color: var(--color-primary);
+      border-radius: 4px;
+      transition: width 0.8s ease-out;
+    }
+
+    .result-percent {
+      font-family: var(--font-en);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      width: 45px;
+      text-align: right;
+    }
+
+    /* Comparison Table Styles */
+    .table-container {
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    .comparison-table th {
+      background-color: var(--bg-tertiary);
+      color: var(--text-primary);
+      font-weight: 700;
+      padding: 16px;
+      border-bottom: 2px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    .comparison-table td {
+      padding: 16px;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    .comparison-table tr:hover {
+      background-color: var(--bg-tertiary);
+    }
+
+    .cand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-secondary);
+      color: white;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-weight: bold;
+      font-size: 0.8rem;
+      margin-right: 6px;
+    }
+
+    .cand-badge-name {
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Detailed Candidate Cards */
+    .cand-cards-container {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .candidate-card {
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+      background-color: var(--bg-secondary);
+    }
+
+    .candidate-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .candidate-card-header {
+      background: linear-gradient(90deg, var(--color-secondary-light) 0%, var(--bg-secondary) 100%);
+      padding: 24px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    [data-theme="dark"] .candidate-card-header {
+      background: linear-gradient(90deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .candidate-title-info {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .candidate-header-num {
+      background-color: var(--color-secondary);
+      color: white;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.3rem;
+      font-family: var(--font-en);
+    }
+
+    .candidate-header-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .candidate-slogan {
+      background-color: var(--color-accent-light);
+      color: var(--color-accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid rgba(217, 119, 6, 0.15);
+    }
+
+    .candidate-card-body {
+      padding: 24px;
+    }
+
+    .policy-sections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .policy-subsection {
+      background-color: var(--bg-tertiary);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .subsection-header {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+      padding-bottom: 8px;
+    }
+
+    .subsection-header svg {
+      width: 18px;
+      height: 18px;
+      color: var(--color-primary);
+    }
+
+    .policy-bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .policy-bullet-list li {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .policy-bullet-list li::before {
+      content: '•';
+      color: var(--color-primary);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    /* Mindmap Grid */
+    .mindmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .mindmap-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mindmap-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mindmap-card-title svg {
+      width: 20px;
+      height: 20px;
+      color: var(--color-primary);
+    }
+
+    .mindmap-pills-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mindmap-pill {
+      background-color: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mindmap-pill .pill-owner {
+      background-color: var(--color-secondary);
+      color: white;
+      font-size: 0.65rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* Alerts */
+    .alert-banner {
+      background-color: var(--color-accent-light);
+      border-left: 4px solid var(--color-accent);
+      padding: 16px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    .alert-banner strong {
+      color: var(--color-accent);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .sidebar {
+        transform: translateX(-100%);
+      }
+      
+      .sidebar.open {
+        transform: translateX(0);
+      }
+
+      .main-content {
+        margin-left: 0;
+        padding: 24px;
+      }
+
+      .mobile-menu-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .search-wrapper {
+        width: 100%;
+      }
+
+      .hero-unit {
+        padding: 24px;
+      }
+
+      .hero-title {
+        font-size: 1.6rem;
+      }
+
+      .section-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Side Navigation Bar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">Si</div>
+      <div class="sidebar-title-wrapper">
+        <h1 class="sidebar-title">สรรหาคณบดี</h1>
+        <span class="sidebar-subtitle">Dean Selection BE 2569</span>
+      </div>
+    </div>
+    
+    <nav class="sidebar-menu">
+      <a href="#overview" class="menu-item active">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+        ภาพรวมข้อมูล
+      </a>
+      
+      <a href="#comparison" class="menu-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+        ตารางเปรียบเทียบ
+      </a>
+
+      <a href="#matcher" class="menu-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+        ประเมินนโยบายที่ตรงใจ
+      </a>
+
+      <div class="menu-section-title">ผู้สมัครรายบุคคล</div>
+      <a href="#cand1" class="menu-item sub-item">
+        <span class="cand-badge" style="background-color: var(--color-primary);">1</span> ผู้สมัครหมายเลข 1
+      </a>
+      <a href="#cand2" class="menu-item sub-item">
+        <span class="cand-badge" style="background-color: var(--color-secondary);">2</span> ผู้สมัครหมายเลข 2
+      </a>
+      <a href="#cand3" class="menu-item sub-item">
+        <span class="cand-badge" style="background-color: #6366f1;">3</span> ผู้สมัครหมายเลข 3
+      </a>
+      <a href="#cand4" class="menu-item sub-item">
+        <span class="cand-badge" style="background-color: #a855f7;">4</span> ผู้สมัครหมายเลข 4
+      </a>
+      <a href="#cand5" class="menu-item sub-item">
+        <span class="cand-badge" style="background-color: var(--color-accent);">5</span> ผู้สมัครหมายเลข 5
+      </a>
+
+      <div class="menu-section-title">ข้อมูลวิเคราะห์</div>
+      <a href="#overlapping" class="menu-item">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v8a4 4 0 01-8 0V7a3 3 0 016 0v4a2 2 0 11-4 0V7a1 1 0 012 0v4"></path></svg>
+        ประเด็นยุทธศาสตร์ร่วม
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="theme-toggle-btn" id="theme-toggle">
+        <svg id="theme-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+        <span id="theme-text">โหมดมืด</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content Body -->
+  <main class="main-content">
+    
+    <!-- Topbar Area -->
+    <header class="topbar">
+      <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="เปิดเมนู">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:28px;height:28px;"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      
+      <div class="search-wrapper">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+        <input type="text" id="search-input" class="search-input" placeholder="ค้นหาตามชื่อ นโยบาย คีย์เวิร์ด...">
+      </div>
+    </header>
+
+    <!-- Overview / Home Section -->
+    <section id="overview" class="section-card">
+      <div class="hero-unit">
+        <span class="hero-tag">สรรหาคณบดี พ.ศ. 2569</span>
+        <h2 class="hero-title">รายงานวิเคราะห์เปรียบเทียบนโยบายการแสดงวิสัยทัศน์</h2>
+        <p class="hero-desc">สรุปสาระสำคัญจากการนำเสนอนโยบายและวิสัยทัศน์ในการบริหารงานของคณะผู้สมัครรับเลือกสรรเป็นคณบดีคณะแพทยศาสตร์ศิริราชพยาบาล มหาวิทยาลัยมหิดล วาระปี พ.ศ. 2569</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="metric-card">
+          <div class="metric-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          </div>
+          <div class="metric-info">
+            <span class="metric-val">5 ท่าน</span>
+            <span class="metric-label">ผู้แสดงวิสัยทัศน์</span>
+          </div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <div class="metric-info">
+            <span class="metric-val">23,000+ คน</span>
+            <span class="metric-label">บุคลากรและนักศึกษา</span>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+          </div>
+          <div class="metric-info">
+            <span class="metric-val">4 ด้านหลัก</span>
+            <span class="metric-label">ขอบข่ายยุทธศาสตร์</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert-banner">
+        <strong>หมายเหตุระบบวิเคราะห์:</strong> การถอดรหัสเสียงวิสัยทัศน์ประมวลผลผ่านระบบปัญญาประดิษฐ์ (AI Whisper Local CPU) ภาษาไทย และเรียบเรียงอย่างรอบด้านเพื่อเป็นโครงสร้างรายงานนโยบายเปรียบเทียบในแง่มุมสวัสดิการ ดิจิทัล วิจัย และนวัตกรรมบริการผู้ป่วย
+      </div>
+      
+      <p style="line-height: 1.6; color: var(--text-secondary);">
+        คณะแพทยศาสตร์ศิริราชพยาบาล ถือเป็นสถาบันการแพทย์ที่ใหญ่และมีความสำคัญที่สุดแห่งหนึ่งของประเทศไทย ด้วยจำนวนบุคลากรเกือบ 18,000 คน และผู้ป่วยมาเยือนถึง 5 ล้านรายต่อปี การสรรหาคณบดีจึงมีความสำคัญยิ่งในการกำหนดทิศทางขององค์กร รายงานฉบับนี้ได้รวบรวมแนวคิด แผนงาน และเป้าหมายเชิงนโยบายของผู้สมัครทั้ง 5 หมายเลขเพื่อช่วยประกอบการพิจารณาเปรียบเทียบวิสัยทัศน์ในเชิงโครงสร้างและยุทธศาสตร์อย่างเป็นกลาง
+      </p>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section id="comparison" class="section-card">
+      <h2 class="section-title">ตารางเปรียบเทียบยุทธศาสตร์และจุดเน้นหลัก</h2>
+      
+      <div class="table-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th style="width: 15%;">หมายเลข / ผู้สมัคร</th>
+              <th style="width: 25%;">สโลแกนและปรัชญาการบริหาร</th>
+              <th style="width: 30%;">แผนงานด้านโครงสร้างพื้นฐานและสวัสดิการ</th>
+              <th style="width: 30%;">นวัตกรรม ดิจิทัล และระบบสุขภาพอัจฉริยะ</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="cand-badge" style="background-color: var(--color-primary);">1</span><strong>ผู้สมัคร 1</strong></td>
+              <td>
+                <span class="hero-tag" style="display:inline-block; margin-bottom: 8px;">Caring for Caregivers</span>
+                <p><em>"ก้าวไปข้างหน้า เริ่มต้นด้วยการใส่ใจคนที่ดูแลคนอื่น"</em></p>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>เสนอทางเดินมีหลังคากันฝน (Weather-proof Walkways) ทั่วสถาบัน</li>
+                  <li>ขยายและปรับปรุงหอพักบุคลากร</li>
+                  <li>การจัดการพื้นที่จอดรถอย่างเป็นระบบและเป็นธรรม</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>ส่งเสริมการวิจัยระดับโลกและเชื่อมโยงงานวิจัยสู่การรักษา (Discovery to Impact)</li>
+                  <li>ขยายความร่วมมือต่างประเทศ ส่งนักวิจัยศึกษาต่อผ่านกองทุนสวิส</li>
+                  <li>บูรณาการระบบวิจัยระดับสากลลงสู่การศึกษารุ่นใหม่</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="cand-badge" style="background-color: var(--color-secondary);">2</span><strong>ผู้สมัคร 2</strong></td>
+              <td>
+                <span class="hero-tag" style="display:inline-block; margin-bottom: 8px; background-color: var(--color-secondary-light); color: var(--color-secondary);">4P Transform</span>
+                <p><em>"4P Transform" & "I See You (ICU)"</em> เน้นเห็นค่ารายบุคคล ลดภาวะหมดไฟ</p>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>สร้างพื้นที่ผ่อนคลายความเครียดให้นักศึกษา "Siriraj My Space"</li>
+                  <li>ปรับการใช้งบจัดซื้อจัดจ้างด้วย e-Procurement ลดความสูญเปล่า</li>
+                  <li>เพิ่มงบจัดสรรดูแลผู้ป่วยโดยตรงและรักษาพยาบาลเป็น 80% (เดิม 40%)</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>ใช้ AI ในการลดภาระงานสารบรรณ/เอกสารของบุคลากร ("Hello AI")</li>
+                  <li>ปรับปรุงหลักสูตรการสอนด้วยการสร้างทักษะความรู้ความเข้าใจด้าน AI (AI Literacy)</li>
+                  <li>ทรานส์ฟอร์มไปสู่การเป็น Healthcare & Wellness Hub</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="cand-badge" style="background-color: #6366f1;">3</span><strong>ผู้สมัคร 3</strong></td>
+              <td>
+                <span class="hero-tag" style="display:inline-block; margin-bottom: 8px; background-color: #e0e7ff; color: #6366f1;">ISEED Framework</span>
+                <p><em>"ISEED Framework"</em> นวัตกรรมและโครงสร้างดิจิทัลเชื่อมต่อสากล</p>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>จัดทำระบบลงคะแนนเสียงอิเล็กทรอนิกส์ (e-Voting) เพื่อสร้างการมีส่วนร่วม</li>
+                  <li>เชื่อมโยงระบบคมนาคมร่วมกับโครงการสถานีรถไฟศิริราช (SRT Transit Hub)</li>
+                  <li>รองรับเคสบัตรทองและผู้ยากไร้กว่า 40% ในพื้นที่ กทม.</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>บูรณาการระบบฐานข้อมูลกลางโรงพยาบาล Phoenix HIS</li>
+                  <li>ติดตั้งใช้งาน AI Chest (ตรวจปอดอัจฉริยะ) ในโรงพยาบาลเครือข่ายแล้ว 600 แห่ง</li>
+                  <li>ปรับโครงสร้างฐานข้อมูลใหญ่สู่ SAP S/4HANA และติดตั้งระบบ Wifi 7</li>
+                  <li>ก่อตั้งบริษัทเทคโนโลยีการแพทย์ระดับสตาร์ทอัพ (Spin-off) แล้ว 6 บริษัท</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="cand-badge" style="background-color: #a855f7;">4</span><strong>ผู้สมัคร 4</strong></td>
+              <td>
+                <span class="hero-tag" style="display:inline-block; margin-bottom: 8px; background-color: #f3e8ff; color: #a855f7;">อยู่เย็นเป็นสุข</span>
+                <p><em>"สุขคน สุขงาน สุขระบบ สุขอนาคต"</em> เพื่อความอยู่เย็นเป็นสุขของชาวศิริราช</p>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>จัดหาและบริหารรถรับส่งบุคลากรที่สะดวกสบาย (Commuter Shuttles)</li>
+                  <li>พัฒนาสวัสดิการพื้นฐาน หอพักพนักงาน และระบบที่จอดรถโปร่งใส</li>
+                  <li>ชูนโยบายการคัดเลือก "Put the right man on the right job"</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>ขยายขีดความสามารถรถการรักษาอัจฉริยะแบบเคลื่อนที่ Stroke Mobile Unit</li>
+                  <li>นำการรักษาระดับชีวภาพยุคใหม่เช่น CAR T-cell และยีนบำบัดมาผลิตทดแทนในไทย</li>
+                  <li>ใช้งานระบบคัดกรอง AI Chest X-ray เพื่อลดภาระรังสีแพทย์</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="cand-badge" style="background-color: var(--color-accent);">5</span><strong>ผู้สมัคร 5</strong></td>
+              <td>
+                <span class="hero-tag" style="display:inline-block; margin-bottom: 8px;">Your Voice</span>
+                <p><em>"Your Voice, Our Next"</em> เน้นขับเคลื่อนองค์กรด้วยกระบอกเสียงของพนักงาน</p>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>สร้างโครงการ Si Residence / Si Dormitory หอพักสวัสดิการราคาย่อมเยา</li>
+                  <li>สร้างกระบวนการรับฟังฟีดแบ็กบุคลากรอย่างต่อเนื่องในการทำงานจริง</li>
+                  <li>ลดงานประชุมและงานเอกสารที่ซ้ำซ้อนของสายการพยาบาล</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="policy-bullet-list">
+                  <li>จัดตั้งหน่วยสนับสนุนวิจัยเชิงรุก Research Catalyst Unit เขียนขอทุนสากล</li>
+                  <li>ขยายการเติบโตศูนย์วิจัยแห่งความเป็นเลิศ SiCORE จาก 8 สู่ 22 ศูนย์</li>
+                  <li>ผสานศาสตร์ Precision Medicine, Genomics และเมตาโบโลมิกส์สู่งานคลินิก</li>
+                  <li>ใช้เทคโนโลยีแอดมินอัตโนมัติ (Automation) คืนพยาบาลสู่การดูแลคนไข้ข้างเตียง</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Policy Matcher Section -->
+    <section id="matcher" class="section-card">
+      <h2 class="section-title">ระบบประเมินนโยบายที่ตรงใจคุณ (Interactive Policy Matcher)</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem;">
+        เลือกประเด็นนโยบายหรือแผนการปรับปรุงที่คุณให้ความสำคัญมากที่สุดเพื่อประเมินความสอดคล้องระหว่างความคิดเห็นของคุณกับวิสัยทัศน์ของผู้สมัครแต่ละท่าน
+      </p>
+
+      <div class="matcher-container">
+        <div class="priority-list">
+          <div class="priority-option" onclick="togglePriority(this, 'c1')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">ทางเดินมีหลังคากันแดดกันฝนทั่วมหาวิทยาลัย</span>
+              <span class="priority-category">โครงสร้างพื้นฐาน / สวัสดิการ</span>
+            </div>
+          </div>
+          
+          <div class="priority-option" onclick="togglePriority(this, 'c2_c5')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">การลดภาระงานเอกสาร/งานแอดมินของฝ่ายพยาบาล</span>
+              <span class="priority-category">การบริหารงานบุคคล / เทคโนโลยี</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c2')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">พื้นที่ผ่อนคลายเฉพาะสำหรับนักศึกษา (My Space)</span>
+              <span class="priority-category">สวัสดิการ / การศึกษา</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c3')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">ระบบ IT ทันสมัย: Windows 11, SAP S/4HANA, Wifi 7</span>
+              <span class="priority-category">ดิจิทัล / โครงสร้างพื้นฐาน</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c5')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">ขยายศูนย์ความเป็นเลิศวิจัย SiCORE (8 → 22 ศูนย์)</span>
+              <span class="priority-category">การวิจัย / วิชาการ</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c4')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">บริการ Stroke Mobile Unit และรถพยาบาลรักษาในตัว</span>
+              <span class="priority-category">บริการทางการแพทย์ / การเข้าถึง</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c1_c4_c5')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">ขยายหอพักสวัสดิการราคาย่อมเยาแก่พนักงาน</span>
+              <span class="priority-category">สวัสดิการ / คุณภาพชีวิต</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c5')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">หน่วยเขียนโครงสร้างวิจัยเพื่อชิงทุนระดับสากลเชิงรุก</span>
+              <span class="priority-category">การวิจัย / นานาชาติ</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c3_c4')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">การใช้งานซอฟต์แวร์ AI คัดกรองตรวจเอกซเรย์หน้าอก (AI Chest)</span>
+              <span class="priority-category">ดิจิทัล / การประยุกต์ใช้</span>
+            </div>
+          </div>
+
+          <div class="priority-option" onclick="togglePriority(this, 'c2')">
+            <div class="checkbox-custom"></div>
+            <div class="priority-label-wrapper">
+              <span class="priority-label">ปรับงบค่ารักษาโดยตรงสู่คนไข้จาก 40% เป็น 80%</span>
+              <span class="priority-category">การเงิน / บริหารจัดการ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="matcher-action-bar">
+          <span style="font-size: 0.85rem; color: var(--text-secondary);" id="selected-count">เลือกแล้ว: 0 นโยบาย</span>
+          <button class="matcher-btn" onclick="calculateMatches()">ประเมินผลนโยบายที่ตรงใจ</button>
+        </div>
+
+        <div class="matcher-results" id="matcher-results">
+          <h3 class="results-title">📊 ผลลัพธ์ความสอดคล้องเชิงวิสัยทัศน์</h3>
+          <div class="result-cards-grid">
+            <div class="result-row">
+              <div class="result-cand-info">
+                <span class="result-cand-num" style="background-color: var(--color-primary);">1</span>
+                <span class="result-cand-name">ผู้สมัครหมายเลข 1</span>
+              </div>
+              <div class="result-progress-wrapper">
+                <div class="result-progress-track">
+                  <div class="result-progress-fill" id="fill-c1" style="width: 0%; background-color: var(--color-primary);"></div>
+                </div>
+                <span class="result-percent" id="pct-c1">0%</span>
+              </div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-cand-info">
+                <span class="result-cand-num" style="background-color: var(--color-secondary);">2</span>
+                <span class="result-cand-name">ผู้สมัครหมายเลข 2</span>
+              </div>
+              <div class="result-progress-wrapper">
+                <div class="result-progress-track">
+                  <div class="result-progress-fill" id="fill-c2" style="width: 0%; background-color: var(--color-secondary);"></div>
+                </div>
+                <span class="result-percent" id="pct-c2">0%</span>
+              </div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-cand-info">
+                <span class="result-cand-num" style="background-color: #6366f1;">3</span>
+                <span class="result-cand-name">ผู้สมัครหมายเลข 3</span>
+              </div>
+              <div class="result-progress-wrapper">
+                <div class="result-progress-track">
+                  <div class="result-progress-fill" id="fill-c3" style="width: 0%; background-color: #6366f1;"></div>
+                </div>
+                <span class="result-percent" id="pct-c3">0%</span>
+              </div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-cand-info">
+                <span class="result-cand-num" style="background-color: #a855f7;">4</span>
+                <span class="result-cand-name">ผู้สมัครหมายเลข 4</span>
+              </div>
+              <div class="result-progress-wrapper">
+                <div class="result-progress-track">
+                  <div class="result-progress-fill" id="fill-c4" style="width: 0%; background-color: #a855f7;"></div>
+                </div>
+                <span class="result-percent" id="pct-c4">0%</span>
+              </div>
+            </div>
+
+            <div class="result-row">
+              <div class="result-cand-info">
+                <span class="result-cand-num" style="background-color: var(--color-accent);">5</span>
+                <span class="result-cand-name">ผู้สมัครหมายเลข 5</span>
+              </div>
+              <div class="result-progress-wrapper">
+                <div class="result-progress-track">
+                  <div class="result-progress-fill" id="fill-c5" style="width: 0%; background-color: var(--color-accent);"></div>
+                </div>
+                <span class="result-percent" id="pct-c5">0%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Individual Analysis Section -->
+    <section id="details" class="section-card">
+      <h2 class="section-title">วิเคราะห์นโยบายผู้สมัครรายบุคคลอย่างละเอียด</h2>
+      
+      <div class="cand-cards-container">
+        
+        <!-- Candidate 1 -->
+        <div class="candidate-card" id="cand1">
+          <div class="candidate-card-header">
+            <div class="candidate-title-info">
+              <span class="candidate-header-num" style="background-color: var(--color-primary);">1</span>
+              <h3 class="candidate-header-name">ผู้สมัครหมายเลข 1</h3>
+            </div>
+            <span class="candidate-slogan">"Caring for the people who care for others"</span>
+          </div>
+          <div class="candidate-card-body">
+            <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; line-height: 1.6;">
+              มุ่งเน้นปรัชญาที่มองย้อนกลับมาดูแลผู้ปฏิบัติงานเพื่อส่งต่อบริการที่ดีสู่ผู้ป่วย ภายใต้คติ "Go fast, go alone; go far, go together" โดยให้ความสำคัญอย่างมากกับขนาดประชากรศิริราชที่หนาแน่นในสถาบัน
+            </p>
+            <div class="policy-sections-grid">
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                  สวัสดิการและคุณภาพชีวิตบุคลากร
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>ชี้ประชากรในศิริราชมีบุคลากรร่วม 18,000 คน นักศึกษากว่า 4,000 คน รวมแล้วกว่า 23,000 คนในพื้นที่จำกัด</li>
+                  <li>เสนอการสร้างทางเดินมีหลังคากันฝน (Weather-proof walkway) ทั่ววิทยาเขต</li>
+                  <li>เน้นปรับปรุงและจัดสรรสวัสดิการหอพักที่รองรับพนักงานได้อย่างทั่วถึง</li>
+                  <li>แก้ปัญหาพื้นที่ที่จอดรถของคณะโดยจัดระบบการจัดเก็บที่เป็นธรรมและโปร่งใส</li>
+                </ul>
+              </div>
+
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                  การวิจัยและความเป็นสากล
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>มุ่งขับเคลื่อนการนำ "งานวิจัยสู่ผลกระทบจริง" (Discovery to Impact) ยกระดับคุณภาพการตรวจรักษา</li>
+                  <li>ประสานความร่วมมือกับมูลนิธิระดับนานาชาติ เช่น สมาคมหรือมูลนิธิจากสวิตเซอร์แลนด์ (Citing Swiss Foundation / Bangerter) เพื่อเปิดทางให้นักวิจัยศิริราชศึกษาต่อต่างประเทศ</li>
+                  <li>ปฏิรูประบบการศึกษาวิชาชีพแพทย์ในอีก 10 ปีข้างหน้าด้วยการเชื่อมโยงระบบการศึกษากับเครือข่ายความร่วมมือสากล</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Candidate 2 -->
+        <div class="candidate-card" id="cand2">
+          <div class="candidate-card-header">
+            <div class="candidate-title-info">
+              <span class="candidate-header-num" style="background-color: var(--color-secondary);">2</span>
+              <h3 class="candidate-header-name">ผู้สมัครหมายเลข 2</h3>
+            </div>
+            <span class="candidate-slogan">"4P Transform — I See You (ICU)"</span>
+          </div>
+          <div class="candidate-card-body">
+            <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; line-height: 1.6;">
+              มีพื้นหลังประสบการณ์การทำงานที่สั่งสมในศิริราชอย่างยาวนานถึง 44 ปี เข้าใจความเหนื่อยล้าของบุคลากรและเน้นยุทธศาสตร์ลดความตึงตัวผ่านเครื่องมืออัตโนมัติ AI
+            </p>
+            <div class="policy-sections-grid">
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                  บุคลากรและผู้ป่วย (Patient & Personnel)
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>ชูยุทธศาสตร์ "I See You (ICU)" เพื่อแสดงออกถึงความเห็นคุณค่าของเจ้าหน้าที่ทุกท่านรายบุคคล</li>
+                  <li>ผลักดันโครงการ "Siriraj My Space" เพื่อเป็นพื้นที่สันทนาการและผ่อนคลายความเครียดให้นักศึกษา</li>
+                  <li>ปรับการให้บริการจากระดับโรงพยาบาลรักษาโรคเฉียบพลันไปสู่การเป็น Wellness & Healthcare Hub</li>
+                </ul>
+              </div>
+
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                  การบริหารจัดการเทคโนโลยีและการเงิน
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>นำเอาระบบปัญญาประดิษฐ์มาประยุกต์ใช้เพื่อผ่อนคลายเอกสาร เช่น โปรแกรม "Hello AI" ลดภาระงานแอดมิน</li>
+                  <li>สร้างทักษะความเข้าใจด้านการใช้ประโยชน์จากระบบ AI (AI Literacy) เข้าในระบบการศึกษาแพทย์</li>
+                  <li>จัดซื้อจัดจ้างผ่านระบบ e-Procurement เพื่อประหยัดงบของสถาบัน</li>
+                  <li>ปรับสัดส่วนการเงินองค์กรโดยเพิ่มสัดส่วนค่าดูแลรักษาผู้ป่วยขึ้นเป็น 80% (จากเดิม 40%) ลดความสูญเสียทางการคลัง</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Candidate 3 -->
+        <div class="candidate-card" id="cand3">
+          <div class="candidate-card-header">
+            <div class="candidate-title-info">
+              <span class="candidate-header-num" style="background-color: #6366f1;">3</span>
+              <h3 class="candidate-header-name">ผู้สมัครหมายเลข 3</h3>
+            </div>
+            <span class="candidate-slogan">"ISEED Framework"</span>
+          </div>
+          <div class="candidate-card-body">
+            <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; line-height: 1.6;">
+              มุ่งสร้างความเป็นผู้นำทางนวัตกรรมและการปฏิรูประบบโครงสร้างเทคโนโลยีระดับวิทยาเขต (IT Infrastructure) อย่างเป็นรูปธรรมสูงสุด รวมถึงการบูรณาการระบบขนส่งมวลชนเชื่อมโยงสถาบัน
+            </p>
+            <div class="policy-sections-grid">
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                  ระบบไอทีและดิจิทัลสถาบัน
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>บูรณาการโครงข่ายระบบไอทีภายในคณะทั้งหมดเปลี่ยนผ่านสู่ Windows 11 และเพิ่ม Cyber Security</li>
+                  <li>ย้ายฐานข้อมูลกลางของคณะขึ้นสู่แพลตฟอร์ม SAP S/4HANA</li>
+                  <li>ติดตั้งใช้งานเครือข่ายสัญญาณ Wifi 7 ทั่วทั้งบริเวณคณะเพื่อความสะดวกในการปฏิบัติงาน</li>
+                  <li>พัฒนาแอปพลิเคชันหรือระบบ Phoenix HIS (Hospital Information System) เพื่อจัดการงานผู้ป่วยแบบรวมศูนย์</li>
+                </ul>
+              </div>
+
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                  นวัตกรรม ผลกระทบสังคม และการขนส่ง
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>เผยข้อมูลความสำเร็จด้านทรัพย์สินทางปัญญา: ช่วง 4 ปีจดสิทธิบัตร 12 ฉบับ สร้างมูลค่ากว่า 9 ล้านบาท</li>
+                  <li>จัดตั้งบริษัท Spin-off 6 แห่งเพื่อขับเคลื่อนนวัตกรรมการรักษาพยาบาลสู่เชิงพาณิชย์และประโยชน์สังคม</li>
+                  <li>ขยายการใช้งานโปรแกรมตรวจวินิจฉัยภาพเอกซเรย์ด้วย AI Chest แก่โรงพยาบาลกระทรวงสาธารณสุขกว่า 600 แห่ง</li>
+                  <li>ดูแลสิทธิประกันสุขภาพ 30 บาท (บัตรทอง) สัดส่วนสูงถึง 40% ของทั้งประเทศ</li>
+                  <li>ร่วมมือการรถไฟแห่งประเทศไทยสร้างศูนย์เปลี่ยนถ่ายการเดินทางระบบรางสถานีศิริราช (SRT Transit Hub)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Candidate 4 -->
+        <div class="candidate-card" id="cand4">
+          <div class="candidate-card-header">
+            <div class="candidate-title-info">
+              <span class="candidate-header-num" style="background-color: #a855f7;">4</span>
+              <h3 class="candidate-header-name">ผู้สมัครหมายเลข 4</h3>
+            </div>
+            <span class="candidate-slogan">"ศิริราช อยู่เย็นเป็นสุข — สุขคน สุขงาน สุขระบบ สุขอนาคต"</span>
+          </div>
+          <div class="candidate-card-body">
+            <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; line-height: 1.6;">
+              มุ่งเน้นความเป็นสวัสดิการพื้นฐานของพนักงานและบุคลากรทุกระดับ การจัดตั้งหน่วยรักษานอกสถานที่ด้วยรถโมบายรักษาด่วน และการเข้าถึงการรักษาเทคโนโลยีชีวภาพระดับสูง
+            </p>
+            <div class="policy-sections-grid">
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                  สวัสดิการและทรัพยากรมนุษย์ (HRM)
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>จัดระบบขนส่งพนักงานด้วยบริการรถรับส่ง (Commuter shuttles) ที่เข้าถึงได้สะดวกขึ้น</li>
+                  <li>สร้างหอพักอำนวยความสะดวกบุคลากรเพื่อลดความเหนื่อยล้าในการเดินทาง</li>
+                  <li>แก้ไขระบบการจัดสรรและระบบจัดการลานจอดรถในบริเวณคณะอย่างโปร่งใส</li>
+                  <li>ชูนโยบายการจัดบุคลากรให้เหมาะกับคุณสมบัติสายงาน "Put the right man on the right job"</li>
+                  <li>สนับสนุนการเสริมทักษะความรู้การบริหาร (Leadership) และทักษะการทำงานร่วมกับผู้อื่น (Soft Skills)</li>
+                </ul>
+              </div>
+
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2-2 2 0 00-2-2m-9 5h4M9 12h1m3 0h4m-3 4h4m-6 0h.01M9 16h.01"></path></svg>
+                  ระบบการแพทย์เคลื่อนที่และไบโอเทค
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>ขยายผลโครงการรถโมบายระบบรักษาโรคหลอดเลือดสมอง (Stroke Mobile Unit) ติดตั้งคอมพิวเตอร์และผ่าตัดได้บนรถ</li>
+                  <li>ขยายการเข้าถึงนวัตกรรมไบโอเทคยุคใหม่ ผลิตสารรักษาภูมิคุ้มกัน CAR T-cell และยีนบำบัด (Gene Therapy) ในประเทศไทยเพื่อลดภาระค่ารักษาพยาบาลของผู้ป่วยในราคาที่เข้าถึงได้</li>
+                  <li>ใช้งานระบบปัญญาประดิษฐ์ AI Chest X-ray คัดกรองตรวจผู้ป่วยจากการสืบทอดช่วงโควิด-19 เพื่อแบ่งเบาความเครียดของรังสีแพทย์</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Candidate 5 -->
+        <div class="candidate-card" id="cand5">
+          <div class="candidate-card-header">
+            <div class="candidate-title-info">
+              <span class="candidate-header-num" style="background-color: var(--color-accent);">5</span>
+              <h3 class="candidate-header-name">ผู้สมัครหมายเลข 5</h3>
+            </div>
+            <span class="candidate-slogan">"Your Voice, Our Next"</span>
+          </div>
+          <div class="candidate-card-body">
+            <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.9rem; line-height: 1.6;">
+              มุ่งเน้นการบูรณาการระบบวิจัยวิทยาศาสตร์พื้นฐานสู่คลินิกจริง การสร้างระบบสนับสนุนการวิจัยในระดับทุนต่างประเทศเชิงรุก และการทวงคืนเวลาดูแลผู้ป่วยของพยาบาลโดยใช้เครื่องมือลดภาระเอกสารซ้ำซ้อน
+            </p>
+            <div class="policy-sections-grid">
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                  การบูรณาการงานวิจัยและวิชาการแพทย์
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>ชูแนวคิดวิจัยคือรากฐานการยกระดับศึกษาและการรักษา นำวิทยาศาสตร์เชิงจีโนมิกส์ (Genomics), เมตาโบโลมิกส์ (Metabolomics) และไมโครไบโอม (Microbiome) ผสานเข้าสู่การบริการรักษาผู้ป่วย</li>
+                  <li>ขยายและจัดการศูนย์ความร่วมมือวิจัยเป็นเลิศศิริราช (SiCORE) จากเดิม 8 ศูนย์ ขยายผลสู่ 22 ศูนย์</li>
+                  <li>จัดตั้งหน่วยงานสนับสนุนงานวิจัยเชิงรุก (Research Catalyst Unit) อำนวยความสะดวกอาจารย์แพทย์ร่างข้อตกลงและส่งเอกสารชิงทุนวิจัยสากลขนาดใหญ่ เช่น ทุนจาก NIH สหรัฐอเมริกา หรือ Wellcome Trust สหราชอาณาจักร</li>
+                </ul>
+              </div>
+
+              <div class="policy-subsection">
+                <h4 class="subsection-header">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                  สวัสดิการบุคลากรและการพยาบาล
+                </h4>
+                <ul class="policy-bullet-list">
+                  <li>สร้างโครงการที่อยู่อาศัยสวัสดิการขนาดย่อม Si Residence / Si Dormitory เพียบพร้อมด้วยสิ่งอำนวยความสะดวก</li>
+                  <li>ลดงานเอกสารแอดมินและการประชุมซ้ำซ้อนของสายงานวิชาชีพพยาบาล โดยใช้ Automation เข้ามาช่วยบริหารจัดการเพื่อให้พยาบาลได้ดูแลผู้ป่วยอย่างใกล้ชิดข้างเตียง</li>
+                  <li>สัญญาที่จะเปิดกว้างฟีดแบ็กจากทุกภาคส่วนในคณะผ่านแคมเปญ Your Voice เพื่อปรับปรุงการทำงานของคณบดีอย่างสม่ำเสมอ</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Overlapping Strategic Focus Areas -->
+    <section id="overlapping" class="section-card">
+      <h2 class="section-title">ประเด็นยุทธศาสตร์ร่วม (Overlapping Strategic Focus Areas)</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 0.9rem;">
+        การวิเคราะห์ความเชื่อมโยงของวิสัยทัศน์ผู้สมัครแสดงให้เห็นว่า แม้จะมีจุดเด่นและแนวทางการดำเนินการที่ต่างกัน แต่ยุทธศาสตร์ส่วนใหญ่มุ่งพัฒนาใน 4 เสาหลักร่วมกันอย่างเด่นชัด:
+      </p>
+
+      <div class="mindmap-grid">
+        <div class="mindmap-card">
+          <h3 class="mindmap-card-title">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            สวัสดิการและบุคลากร
+          </h3>
+          <div class="mindmap-pills-container">
+            <div class="mindmap-pill"><span class="pill-owner">1</span> ทางเดินกันฝน</div>
+            <div class="mindmap-pill"><span class="pill-owner">1</span><span class="pill-owner">4</span><span class="pill-owner">5</span> ขยายหอพัก</div>
+            <div class="mindmap-pill"><span class="pill-owner">1</span><span class="pill-owner">4</span> บริหารลานจอดรถ</div>
+            <div class="mindmap-pill"><span class="pill-owner">2</span> Siriraj My Space</div>
+            <div class="mindmap-pill"><span class="pill-owner">4</span> บริการรถรับส่ง</div>
+            <div class="mindmap-pill"><span class="pill-owner">5</span> นโยบาย Si Residence</div>
+          </div>
+        </div>
+
+        <div class="mindmap-card">
+          <h3 class="mindmap-card-title">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            ดิจิทัลและระบบไอที (AI)
+          </h3>
+          <div class="mindmap-pills-container">
+            <div class="mindmap-pill"><span class="pill-owner">2</span> หลักสูตร AI Literacy</div>
+            <div class="mindmap-pill"><span class="pill-owner">2</span> เครื่องมือลดงาน "Hello AI"</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span> ระบบสารสนเทศ Phoenix HIS</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span> ระบบไอที SAP S/4HANA & Wifi 7</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span><span class="pill-owner">4</span> โปรแกรมคัดกรอง AI Chest</div>
+            <div class="mindmap-pill"><span class="pill-owner">5</span> เทคโนโลยีทดแทนงานพยาบาล</div>
+          </div>
+        </div>
+
+        <div class="mindmap-card">
+          <h3 class="mindmap-card-title">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+            การวิจัยและนวัตกรรม
+          </h3>
+          <div class="mindmap-pills-container">
+            <div class="mindmap-pill"><span class="pill-owner">1</span> ทุนความร่วมมือสวิตเซอร์แลนด์</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span> นวัตกรรมเชิงสิทธิบัตรและ Spin-offs</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span> ความร่วมมือออกซ์ฟอร์ด/คิงส์คอลเลจ</div>
+            <div class="mindmap-pill"><span class="pill-owner">5</span> ดันทุนวิจัยนอกด้วย Catalyst Unit</div>
+            <div class="mindmap-pill"><span class="pill-owner">5</span> ขยายศูนย์วิจัย SiCORE (22 ศูนย์)</div>
+          </div>
+        </div>
+
+        <div class="mindmap-card">
+          <h3 class="mindmap-card-title">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+            บริการและการดูแลผู้ป่วย
+          </h3>
+          <div class="mindmap-pills-container">
+            <div class="mindmap-pill"><span class="pill-owner">2</span> บริการระดับ Wellness Hub</div>
+            <div class="mindmap-pill"><span class="pill-owner">2</span> ทุ่มงบประมาณเข้าผู้ป่วยโดยตรง 80%</div>
+            <div class="mindmap-pill"><span class="pill-owner">3</span> โครงการขนส่งรองรับคนไข้ SRT Hub</div>
+            <div class="mindmap-pill"><span class="pill-owner">4</span>Stroke Mobile Unit รักษาในรถ</div>
+            <div class="mindmap-pill"><span class="pill-owner">4</span> การรักษาระดับสูง ยีนบำบัด & CAR T-cell</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Theme Management
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const themeText = document.getElementById('theme-text');
+    
+    // Check local storage or system preference
+    if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeText.textContent = 'โหมดสว่าง';
+      themeIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>`;
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      themeText.textContent = 'โหมดมืด';
+      themeIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path>`;
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+      if (document.documentElement.getAttribute('data-theme') === 'dark') {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+        themeText.textContent = 'โหมดมืด';
+        themeIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path>`;
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+        themeText.textContent = 'โหมดสว่าง';
+        themeIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path>`;
+      }
+    });
+
+    // Mobile Navigation Drawer Toggle
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const sidebar = document.getElementById('sidebar');
+    
+    mobileToggle.addEventListener('click', (e) => {
+      sidebar.classList.toggle('open');
+      e.stopPropagation();
+    });
+
+    document.addEventListener('click', (e) => {
+      if (sidebar.classList.contains('open') && !sidebar.contains(e.target) && e.target !== mobileToggle) {
+        sidebar.classList.remove('open');
+      }
+    });
+
+    // Active Menu Switching on Scroll
+    const sections = document.querySelectorAll('section, .candidate-card');
+    const navItems = document.querySelectorAll('.sidebar-menu .menu-item');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 120)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navItems.forEach(item => {
+        item.classList.remove('active');
+        const href = item.getAttribute('href');
+        if (href && href.substring(1) === current) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Interactive Policy Matcher Logic
+    const priorityWeights = {
+      c1: { c1: 3, c4: 1, c5: 1 }, // walkways
+      c2_c5: { c2: 2.5, c5: 2.5 }, // nurse admin reduction
+      c2: { c2: 3 }, // student space / wellness
+      c3: { c3: 3 }, // SAP / IT
+      c5: { c5: 3 }, // research centers / SiCORE
+      c4: { c4: 3 }, // stroke mobile unit
+      c1_c4_c5: { c1: 1.5, c4: 1.5, c5: 1.5 }, // dorms
+      c5_grant: { c5: 3 }, // catalyst
+      c3_c4: { c3: 2, c4: 2 }, // AI chest
+      c2_budget: { c2: 3 } // 80% budget
+    };
+
+    // Mapping option indices to weights keys
+    const optionMapping = [
+      'c1',        // weather proof walkway
+      'c2_c5',     // nurse paperwork
+      'c2',        // student space
+      'c3',        // IT / Wifi 7
+      'c5',        // SiCORE
+      'c4',        // Stroke mobile
+      'c1_c4_c5',  // dorms
+      'c5_grant',  // catalyst (8th option index 7)
+      'c3_c4',     // AI chest (9th option index 8)
+      'c2_budget'  // 80% budget (10th option index 9)
+    ];
+
+    const selectedOptions = new Set();
+
+    function togglePriority(element, key) {
+      element.classList.toggle('selected');
+      const index = Array.from(element.parentNode.children).indexOf(element);
+      const mappedKey = optionMapping[index];
+      
+      if (element.classList.contains('selected')) {
+        selectedOptions.add(mappedKey);
+      } else {
+        selectedOptions.delete(mappedKey);
+      }
+
+      document.getElementById('selected-count').textContent = `เลือกแล้ว: ${selectedOptions.size} นโยบาย`;
+    }
+
+    function calculateMatches() {
+      const resultsDiv = document.getElementById('matcher-results');
+      resultsDiv.style.display = 'block';
+
+      // Reset scores
+      const scores = { c1: 0, c2: 0, c3: 0, c4: 0, c5: 0 };
+      let maxPossibleScore = 0;
+
+      selectedOptions.forEach(key => {
+        const weights = priorityWeights[key] || priorityWeights[optionMapping.find(k => k === key || k.startsWith(key))];
+        if (weights) {
+          // Find max value in this weights set to increment max possible
+          let maxVal = 0;
+          for (let c in weights) {
+            scores[c] += weights[c];
+            if (weights[c] > maxVal) maxVal = weights[c];
+          }
+          maxPossibleScore += maxVal;
+        }
+      });
+
+      // Avoid division by zero
+      if (maxPossibleScore === 0) {
+        maxPossibleScore = 1;
+      }
+
+      // Calculate percentages and update DOM
+      for (let c in scores) {
+        let percent = Math.round((scores[c] / maxPossibleScore) * 100);
+        if (selectedOptions.size === 0) percent = 0;
+        
+        const fillBar = document.getElementById(`fill-${c}`);
+        const textVal = document.getElementById(`pct-${c}`);
+        
+        fillBar.style.width = `${percent}%`;
+        textVal.textContent = `${percent}%`;
+      }
+      
+      // Scroll to results
+      resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Client-side Search Functionality
+    const searchInput = document.getElementById('search-input');
+    
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.candidate-card');
+      const rows = document.querySelectorAll('.comparison-table tbody tr');
+
+      // Filter detailed cards
+      cards.forEach(card => {
+        const content = card.textContent.toLowerCase();
+        if (content.includes(query)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      // Filter table rows
+      rows.forEach(row => {
+        const content = row.textContent.toLowerCase();
+        if (content.includes(query)) {
+          row.style.display = 'table-row';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

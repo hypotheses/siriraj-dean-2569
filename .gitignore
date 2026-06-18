@@ -1,0 +1,7 @@
+# Ignore all files by default to prevent pushing large media and transcript files
+*
+
+# Allow these files
+!.gitignore
+!index.html
+!Dean-2569-Policies-Analysis.html
